@@ -31,7 +31,10 @@ export default function Chatbot() {
       const response = await fetch(`${apiBaseUrl}/api/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message }),
+        body: JSON.stringify({
+          message,
+          history: messages.filter((_, index) => index > 0).slice(-8).map(({ role, text }) => ({ role, text })),
+        }),
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || `Chat server returned an error (${response.status}).`);
