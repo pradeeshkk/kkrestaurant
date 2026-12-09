@@ -70,6 +70,7 @@ const send = (res, status, payload) => {
 
 const stopWords = new Set(['what', 'where', 'when', 'how', 'does', 'your', 'you', 'the', 'are', 'is', 'can', 'do', 'for', 'and', 'with', 'have', 'price', 'please', 'tell', 'about', 'restaurant']);
 const aliases = new Map([
+  ...['located', 'location', 'address', 'directions', 'reach', 'find'].map((word) => [word, 'location']),
   ...['open', 'opening', 'close', 'closing', 'time', 'today', 'hours'].map((word) => [word, 'hours']),
   ...['saturday', 'saturdays', 'sunday', 'sundays', 'weekend', 'weekends'].map((word) => [word, 'weekend']),
   ...['book', 'booking', 'reserve', 'reservation', 'table'].map((word) => [word, 'reservation']),

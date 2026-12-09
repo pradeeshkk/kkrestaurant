@@ -3,7 +3,7 @@
 .buttler-launcher:hover { background: var(--choc-700); transform: translateY(-2px); }
 .buttler-launcher.is-open { width: 54px; min-height: 54px; justify-content: center; padding: 0; font-size: 1.8rem; }
 .buttler-launcher-icon { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--saffron); color: var(--choc-900); font-size: 1rem; }
-.buttler-panel { position: absolute; right: 0; bottom: 72px; display: flex; flex-direction: column; width: min(390px, calc(100vw - 32px)); height: min(520px, calc(100dvh - var(--nav-h) - 180px)); overflow: hidden; border: 1px solid var(--paper-3); border-radius: 22px; background: var(--paper); box-shadow: 0 18px 60px rgba(28,10,4,.24); animation: buttler-rise .22s var(--ease); }
+.buttler-panel { position: absolute; right: 0; bottom: 72px; display: flex; flex-direction: column; width: min(390px, calc(100vw - 32px)); height: min(620px, calc(100dvh - var(--nav-h) - 104px)); overflow: hidden; border: 1px solid var(--paper-3); border-radius: 22px; background: var(--paper); box-shadow: 0 18px 60px rgba(28,10,4,.24); animation: buttler-rise .22s var(--ease); }
 .buttler-panel.is-moved { position: fixed; right: auto; bottom: auto; animation: none; }
 @keyframes buttler-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 .buttler-header { display: flex; align-items: center; gap: 12px; padding: 17px 18px; background: var(--choc-800); color: #fff8e9; cursor: grab; touch-action: none; user-select: none; }
@@ -27,5 +27,5 @@
 .buttler-form button { width: 42px; flex: none; border: 0; border-radius: 50%; background: var(--saffron); color: var(--choc-900); font-size: 1.35rem; font-weight: 700; cursor: pointer; }
 .buttler-form button:disabled { opacity: .45; cursor: default; }
 .buttler-note { margin: 0; padding: 0 15px 10px; background: #fffaf0; color: var(--ink-soft); text-align: center; font-size: .72rem; }
-@media (max-width: 480px) { .buttler { right: 14px; bottom: 14px; } .buttler-panel { right: -2px; bottom: 66px; width: min(390px, calc(100vw - 28px)); height: min(520px, calc(100dvh - var(--nav-h) - 160px)); } .buttler-panel.is-moved { right: auto; bottom: auto; width: min(390px, calc(100vw - 28px)); } .buttler-launcher { min-height: 54px; padding: 0 17px; } }
+@media (max-width: 480px) { .buttler { right: 14px; bottom: 14px; } .buttler-panel { right: -2px; bottom: 66px; width: min(390px, calc(100vw - 28px)); height: min(620px, calc(100dvh - var(--nav-h) - 92px)); } .buttler-panel.is-moved { right: auto; bottom: auto; width: min(390px, calc(100vw - 28px)); } .buttler-launcher { min-height: 54px; padding: 0 17px; } }
 @media (prefers-reduced-motion: reduce) { .buttler-panel { animation: none; } }
