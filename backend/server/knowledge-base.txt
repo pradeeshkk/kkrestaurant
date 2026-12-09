@@ -1,0 +1,242 @@
+K.K. RESTAURANT — RAG KNOWLEDGE BASE
+Format: standalone retrieval chunks
+Business: K.K. Restaurant | Location: Navalur, Chennai
+Each chunk contains a topic, alternative customer phrasings, and standalone content.
+==============================================================================
+
+CHUNK 01
+TOPIC: Restaurant Location
+ALSO ASKED AS: Where is K.K. Restaurant?; What is your address?; How do I reach the restaurant?; K.K. Restaurant enga irukku?
+CONTENT: K.K. Restaurant is located on the first floor of Bhoomi & Buildings, near Pole Star on OMR Road, opposite Vivira Mall, Navalur, Chennai – 600130. Customers can use Vivira Mall and Pole Star as nearby landmarks when travelling to the restaurant. The restaurant serves customers in and around Navalur and the OMR area. The address is suitable for customers planning a dine-in visit, takeaway collection, or a table reservation.
+------------------------------------------------------------------------------
+
+CHUNK 02
+TOPIC: Opening Hours
+ALSO ASKED AS: What are your opening and closing times?; Are you open on weekends?; What time do you close today?
+CONTENT: K.K. Restaurant operates from 7:30 AM to 10:30 PM Monday through Friday. On Saturdays and Sundays, the restaurant operates from 7:30 AM to 11:30 PM. Weekend closing time is one hour later than the weekday closing time. Customers planning a visit should use the schedule for the relevant day of the week. These are the restaurant's stated regular operating hours.
+------------------------------------------------------------------------------
+
+CHUNK 03
+TOPIC: Restaurant History
+ALSO ASKED AS: Since when has K.K. Restaurant been operating?; When was the restaurant started?; How old is K.K. Restaurant?
+CONTENT: K.K. Restaurant has been serving food and dining customers since 1999. The restaurant is based in Navalur, Chennai, and serves people looking for Indian food in a comfortable dining setting. Its history dates back to 1999, giving the business a long-standing presence in the area. Customers asking about the restaurant's establishment can be told that it began operating in 1999.
+------------------------------------------------------------------------------
+
+CHUNK 04
+TOPIC: Average Dining Cost
+ALSO ASKED AS: How much does a meal cost per person?; What is the average price?; Is it expensive to eat there?
+CONTENT: The average customer spend at K.K. Restaurant is approximately ₹200 to ₹400 per person. This range gives customers a general idea of the expected dining cost. The actual bill can vary depending on the dishes, quantities, and beverages ordered. Customers can refer to the listed menu prices for individual dishes when estimating their order. The average spend is a per-person estimate, not a fixed meal package price.
+------------------------------------------------------------------------------
+
+CHUNK 05
+TOPIC: Contact Details
+ALSO ASKED AS: How can I contact K.K. Restaurant?; What is the restaurant phone number?; What is your email address?
+CONTENT: K.K. Restaurant's listed contact details are phone number 9876543210 and email address kkrestaurant@gmail.com. Customers can use these details to make enquiries about the restaurant, its services, or a planned visit. For a table reservation, customers can also use the reservation facility on the restaurant website. The phone number and email address are the contact details provided for the K.K. Restaurant project.
+------------------------------------------------------------------------------
+
+CHUNK 06
+TOPIC: Dine-in Service
+ALSO ASKED AS: Can we eat at the restaurant?; Do you have dine-in?; Can families visit and have food there?
+CONTENT: K.K. Restaurant provides dine-in service at its Navalur, Chennai location. Customers can visit the restaurant and enjoy their meals in the dining area. The restaurant is intended for customers such as families, friends, couples, students, tourists, and groups looking for Indian food and a comfortable place to dine. Customers who want to plan their visit can check the opening hours or make a table reservation.
+------------------------------------------------------------------------------
+
+CHUNK 07
+TOPIC: Takeaway Service
+ALSO ASKED AS: Can I order food for takeaway?; Do you provide parcel service?; Can I collect food?
+CONTENT: K.K. Restaurant offers takeaway service. Customers can order food to take away and consume it elsewhere rather than dining inside the restaurant. Takeaway is one of the restaurant's stated services, alongside dine-in and table reservation. Customers looking for takeaway can contact the restaurant to enquire about ordering and collection arrangements. Home delivery is a separate service and is not offered by K.K. Restaurant.
+------------------------------------------------------------------------------
+
+CHUNK 08
+TOPIC: Home Delivery Availability
+ALSO ASKED AS: Do you deliver food to homes?; Is home delivery available?; Can you deliver to my location?
+CONTENT: K.K. Restaurant does not provide home delivery. Customers who want food from the restaurant can visit the Navalur location for dine-in or use the takeaway service. The restaurant's available services include dine-in, table reservation, and takeaway. A customer should not be promised delivery to a home or other address. If a customer asks for delivery, explain politely that home delivery is not currently one of the restaurant's services.
+------------------------------------------------------------------------------
+
+CHUNK 09
+TOPIC: Food Serving Time
+ALSO ASKED AS: How long does food take to arrive at the table?; What is the waiting time for food?; How many minutes for serving?
+CONTENT: The usual food serving time at K.K. Restaurant is approximately 20 to 30 minutes. Customers can use this as a general estimate when planning their meal. Actual serving time may depend on the dishes ordered and the restaurant's order flow at the time of the visit. This estimate refers to food serving time at the restaurant; it should not be described as a home-delivery or delivery-arrival time because home delivery is not offered.
+------------------------------------------------------------------------------
+
+CHUNK 10
+TOPIC: Parking Availability
+ALSO ASKED AS: Is parking available?; Do you have free parking?; Where can I park my vehicle?
+CONTENT: K.K. Restaurant provides free parking for customers. Visitors coming to the restaurant by vehicle can use the parking facility without a stated parking charge. This is useful for families, groups, and other customers travelling to the Navalur location. The restaurant is on the first floor of Bhoomi & Buildings near Pole Star and opposite Vivira Mall on OMR Road. Customers may use the location landmarks to find the restaurant.
+------------------------------------------------------------------------------
+
+CHUNK 11
+TOPIC: Birthday Celebrations
+ALSO ASKED AS: Can I celebrate a birthday at the restaurant?; Do you arrange birthday celebrations?; Is birthday celebration free?
+CONTENT: K.K. Restaurant allows customers to celebrate birthdays at the restaurant when they request it. Birthday celebrations are provided free of charge. Customers who want to celebrate a birthday should make the request to the restaurant so that the team is aware of the occasion. The celebration arrangement is associated with a customer visit to the restaurant. Customers can contact the restaurant or mention the request while planning a table reservation.
+------------------------------------------------------------------------------
+
+CHUNK 12
+TOPIC: Anniversary Celebrations
+ALSO ASKED AS: Can we celebrate our wedding anniversary there?; Do you offer anniversary arrangements?; Is anniversary celebration free?
+CONTENT: K.K. Restaurant allows customers to celebrate anniversaries at the restaurant when they request it. Anniversary celebrations are provided free of charge. Customers planning an anniversary visit should inform the restaurant of the occasion so the request is known in advance. This facility is intended for customers celebrating at the restaurant. Customers can contact the restaurant or include the request while arranging a table reservation.
+------------------------------------------------------------------------------
+
+CHUNK 13
+TOPIC: Bulk Meal Orders
+ALSO ASKED AS: What is the minimum bulk order?; Can I order meals for a group?; How many meals are needed for a bulk order?
+CONTENT: K.K. Restaurant accepts bulk meal orders with a minimum order quantity of 10 meals. Customers planning to order meals in bulk should ensure that the order includes at least 10 meals. This minimum applies to bulk meal orders and should not be confused with the restaurant's regular dine-in service. Customers who need a bulk meal order can contact the restaurant to discuss their requirements and arrangements.
+------------------------------------------------------------------------------
+
+CHUNK 14
+TOPIC: Catering Availability
+ALSO ASKED AS: Do you provide catering?; Can you cater for a function?; Do you supply food for events?
+CONTENT: K.K. Restaurant does not provide catering services. Customers looking for food service at an outside event, function, or venue should not be told that catering is available. The restaurant's stated services are dine-in, table reservation, and takeaway, along with bulk meal orders subject to a minimum of 10 meals. Bulk meal orders should not be represented as event catering. Customers can visit the restaurant or enquire about takeaway instead.
+------------------------------------------------------------------------------
+
+CHUNK 15
+TOPIC: Alcohol Availability
+ALSO ASKED AS: Do you serve alcohol?; Is beer or liquor available?; Can I get alcoholic drinks there?
+CONTENT: K.K. Restaurant does not serve alcohol. Customers looking for alcoholic beverages should be informed that alcohol is not available at the restaurant. The restaurant focuses on food and dining services and its listed menu includes food items and filter coffee. Do not suggest that beer, wine, liquor, or other alcoholic drinks can be ordered at K.K. Restaurant. Customers can ask about the food and non-alcoholic menu options instead.
+------------------------------------------------------------------------------
+
+CHUNK 16
+TOPIC: Smoking Policy
+ALSO ASKED AS: Can customers smoke inside?; Is smoking allowed?; Do you have a smoking area?
+CONTENT: Smoking is prohibited inside K.K. Restaurant. Customers should not smoke within the restaurant premises. If a customer asks whether smoking is permitted indoors, explain clearly that it is not allowed. Do not tell customers that an indoor smoking area is available. This policy applies to the restaurant's indoor dining environment and helps maintain a comfortable space for customers.
+------------------------------------------------------------------------------
+
+CHUNK 17
+TOPIC: Menu Overview
+ALSO ASKED AS: What food do you have?; Can I see your menu?; What dishes are available at K.K. Restaurant?
+CONTENT: K.K. Restaurant's listed menu includes South Indian vegetarian dishes, non-vegetarian dishes, snacks or starters, desserts, and beverages. Examples include Chicken Biryani, Chicken Chettinad, South Indian Meals, Masala Dosa, Classic Dosa, Idli Sambar, Ghee Pongal, Paneer Butter Masala, Paneer Tikka, Kadai Paneer, Rava Kesari, and Filter Coffee. Listed prices range from ₹60 for Filter Coffee to ₹340 for Chicken Chettinad. Customers can ask about an individual dish and its listed price.
+------------------------------------------------------------------------------
+
+CHUNK 18
+TOPIC: Chicken Biryani
+ALSO ASKED AS: How much is Chicken Biryani?; Do you have chicken biryani?; What is the price of biryani?
+CONTENT: Chicken Biryani is listed on the K.K. Restaurant menu at ₹320. The dish is described as fragrant seeraga samba rice layered with tender marinated chicken and the restaurant's house spice blend. It is listed as a non-vegetarian menu item. Customers asking for the price can be told the listed price is ₹320. Customers can enquire with the restaurant about ordering the dish.
+------------------------------------------------------------------------------
+
+CHUNK 19
+TOPIC: Chicken Chettinad
+ALSO ASKED AS: What is the price of Chicken Chettinad?; Do you serve Chettinad chicken?; How much does it cost?
+CONTENT: Chicken Chettinad is listed on the K.K. Restaurant menu at ₹340. It is described as a Chettinad-style chicken curry slow-cooked with freshly roasted spices, black pepper, and curry leaves. The dish is listed as a non-vegetarian item. Customers asking about Chicken Chettinad can be told that its listed menu price is ₹340. It is one of the restaurant's chicken-based menu options.
+------------------------------------------------------------------------------
+
+CHUNK 20
+TOPIC: South Indian Meals
+ALSO ASKED AS: How much are South Indian meals?; Do you have a meals plate?; What comes with South Indian Meals?
+CONTENT: South Indian Meals is listed at ₹260 and is a vegetarian menu item. The meal is described as a traditional banana-leaf meal that includes rice, sambar, rasam, poriyal, kootu, curd, and payasam. Customers looking for a traditional South Indian meal can consider this menu option. The listed price is ₹260. Customers with questions about portion size or current availability can contact the restaurant.
+------------------------------------------------------------------------------
+
+CHUNK 21
+TOPIC: Masala Dosa
+ALSO ASKED AS: How much is Masala Dosa?; Do you have potato masala dosa?; What is the dosa price?
+CONTENT: Masala Dosa is listed on the K.K. Restaurant menu at ₹140. It is described as a crisp golden dosa served with spiced potato masala, coconut chutney, and sambar. This dish is listed as vegetarian. Customers asking about Masala Dosa can be told that its listed price is ₹140. It is one of the South Indian dosa options on the restaurant's menu.
+------------------------------------------------------------------------------
+
+CHUNK 22
+TOPIC: Idli Sambar
+ALSO ASKED AS: What is the price of Idli Sambar?; Do you serve idli?; How much does idli cost?
+CONTENT: Idli Sambar is listed on the K.K. Restaurant menu at ₹90. It is described as soft steamed rice cakes served with hot lentil sambar and freshly ground chutneys. This is a vegetarian South Indian menu item. Customers asking about the price can be told that Idli Sambar is listed at ₹90. Customers can enquire at the restaurant about the dish and its availability when they visit.
+------------------------------------------------------------------------------
+
+CHUNK 23
+TOPIC: Ghee Pongal
+ALSO ASKED AS: How much is Ghee Pongal?; Do you have pongal?; What is the price of pongal?
+CONTENT: Ghee Pongal is listed on the K.K. Restaurant menu at ₹120. It is described as rice and moong dal slow-cooked with pepper, cumin, cashews, and pure ghee. The dish is listed as vegetarian. Customers asking for Ghee Pongal or its price can be told that the listed price is ₹120. It is a South Indian menu option at K.K. Restaurant.
+------------------------------------------------------------------------------
+
+CHUNK 24
+TOPIC: Paneer Butter Masala
+ALSO ASKED AS: What is the price of Paneer Butter Masala?; Do you serve paneer butter masala?; How much is the paneer curry?
+CONTENT: Paneer Butter Masala is listed on the K.K. Restaurant menu at ₹280. The dish is described as soft paneer cubes cooked in a rich tomato-butter gravy and finished with cream. It is listed as a vegetarian item. Customers asking about the dish can be told that its listed price is ₹280. It is one of the paneer-based curry options on the restaurant's menu.
+------------------------------------------------------------------------------
+
+CHUNK 25
+TOPIC: Classic Dosa
+ALSO ASKED AS: How much is plain or classic dosa?; Do you have classic dosa?; What is the price of dosa?
+CONTENT: Classic Dosa is listed on the K.K. Restaurant menu at ₹110. It is described as a paper-thin golden dosa made from stone-ground batter and served with chutneys and sambar. This dish is listed as vegetarian. Customers asking about Classic Dosa can be told that the listed menu price is ₹110. It is a dosa option for customers who prefer a classic preparation without the potato masala filling.
+------------------------------------------------------------------------------
+
+CHUNK 26
+TOPIC: Paneer Tikka
+ALSO ASKED AS: What is the price of Paneer Tikka?; Do you have paneer tikka?; Is paneer tikka vegetarian?
+CONTENT: Paneer Tikka is listed on the K.K. Restaurant menu at ₹260 and is a vegetarian dish. It is described as marinated paneer cubes grilled until smoky and lightly charred, served with mint chutney. Customers asking about Paneer Tikka can be told that its listed price is ₹260. It is one of the paneer-based options on the restaurant's menu.
+------------------------------------------------------------------------------
+
+CHUNK 27
+TOPIC: Kadai Paneer
+ALSO ASKED AS: How much is Kadai Paneer?; Do you serve kadai paneer?; What is the price of paneer kadai?
+CONTENT: Kadai Paneer is listed on the K.K. Restaurant menu at ₹290. It is described as paneer cooked with capsicum and onion in freshly ground kadai masala. The dish is listed as vegetarian. Customers asking about Kadai Paneer can be told that its listed menu price is ₹290. It is one of the restaurant's paneer curry options.
+------------------------------------------------------------------------------
+
+CHUNK 28
+TOPIC: Rava Kesari
+ALSO ASKED AS: What is the price of Rava Kesari?; Do you have kesari?; How much is the dessert?
+CONTENT: Rava Kesari is listed on the K.K. Restaurant menu at ₹90. It is described as a semolina sweet cooked in ghee with saffron, cardamom, and roasted cashews. The dish is listed as vegetarian. Customers asking about Rava Kesari can be told that its listed price is ₹90. It is a sweet menu option for customers who want a dessert after their meal.
+------------------------------------------------------------------------------
+
+CHUNK 29
+TOPIC: Filter Coffee
+ALSO ASKED AS: How much is filter coffee?; Do you serve South Indian filter coffee?; What is the coffee price?
+CONTENT: Filter Coffee is listed on the K.K. Restaurant menu at ₹60. It is described as strong decoction coffee mixed with frothy hot milk and served in a traditional dabarah set. The menu lists it as a vegetarian item. Customers asking about Filter Coffee can be told that its listed price is ₹60. It is the beverage option identified in the supplied K.K. Restaurant menu details.
+------------------------------------------------------------------------------
+
+CHUNK 30
+TOPIC: Vegetarian Options
+ALSO ASKED AS: Do you have vegetarian food?; What veg dishes are available?; Is there a vegetarian menu?
+CONTENT: K.K. Restaurant's listed vegetarian menu options include South Indian Meals at ₹260, Masala Dosa at ₹140, Idli Sambar at ₹90, Ghee Pongal at ₹120, Paneer Butter Masala at ₹280, Classic Dosa at ₹110, Paneer Tikka at ₹260, Kadai Paneer at ₹290, Rava Kesari at ₹90, and Filter Coffee at ₹60. Customers looking for vegetarian food can choose from these listed items. These are the vegetarian dishes identified in the supplied menu.
+------------------------------------------------------------------------------
+
+CHUNK 31
+TOPIC: Non-Vegetarian Options
+ALSO ASKED AS: Do you have non-veg food?; What chicken dishes are available?; Is biryani available?
+CONTENT: K.K. Restaurant's listed non-vegetarian menu includes Chicken Biryani at ₹320 and Chicken Chettinad at ₹340. Chicken Biryani is described as seeraga samba rice layered with marinated chicken and house spices. Chicken Chettinad is described as a slow-cooked chicken curry with roasted spices, black pepper, and curry leaves. Customers looking for non-vegetarian food can ask about these listed chicken dishes.
+------------------------------------------------------------------------------
+
+CHUNK 32
+TOPIC: South Indian Food Options
+ALSO ASKED AS: Do you serve South Indian food?; What traditional South Indian dishes do you have?; Can I get dosa, idli, or meals?
+CONTENT: K.K. Restaurant's menu includes several South Indian dishes, such as South Indian Meals, Masala Dosa, Classic Dosa, Idli Sambar, and Ghee Pongal. The menu also lists Filter Coffee as a beverage. These dishes provide options for customers looking for familiar South Indian food. Listed prices are ₹260 for South Indian Meals, ₹140 for Masala Dosa, ₹110 for Classic Dosa, ₹90 for Idli Sambar, ₹120 for Ghee Pongal, and ₹60 for Filter Coffee.
+------------------------------------------------------------------------------
+
+CHUNK 33
+TOPIC: Table Reservation
+ALSO ASKED AS: Can I reserve a table?; How do I book a table?; Do you accept reservations?
+CONTENT: K.K. Restaurant provides a table reservation facility. Customers can use the reservation form on the restaurant website to submit their booking details. The form collects the customer's name, email address, phone number, reservation date, time, number of guests, and any optional special requests. Customers who want to dine at a planned time can use this facility to send a reservation request. A submitted request should not be described as confirmed unless the restaurant confirms it.
+------------------------------------------------------------------------------
+
+CHUNK 34
+TOPIC: Reservation Time Slots
+ALSO ASKED AS: What time slots are available for booking?; Can I book a table at 7:30 PM?; What reservation times can I choose?
+CONTENT: The website reservation form lists these time options: 7:30 AM, 9:30 AM, 11:30 AM, 1:30 PM, 3:30 PM, 5:30 PM, 7:30 PM, and 9:30 PM. Customers using the website form can select from the available listed options. These are the time choices implemented in the reservation form. They should be treated as website booking options and not as a complete statement of every possible dining or walk-in time.
+------------------------------------------------------------------------------
+
+CHUNK 35
+TOPIC: Reservation Guest Limit
+ALSO ASKED AS: How many people can I book a table for?; Can I reserve for 20 guests?; What is the maximum number of guests?
+CONTENT: The K.K. Restaurant website reservation form accepts a guest count from 1 to 20 people. Customers can enter the number of guests within this range when submitting a reservation request. The form does not accept a guest count below 1 or above 20. A request for more than 20 guests should not be promised through the standard form; the customer can contact the restaurant to discuss the requirement.
+------------------------------------------------------------------------------
+
+CHUNK 36
+TOPIC: Fresh Ingredients
+ALSO ASKED AS: Do you use fresh ingredients?; Are your vegetables and spices fresh?; Where do you source ingredients?
+CONTENT: The K.K. Restaurant website describes its food preparation as using fresh ingredients. It states that vegetables, spices, and coconut are sourced fresh every morning from trusted local farms. This description communicates the restaurant's stated approach to ingredient sourcing and preparation. Customers asking about freshness can be told that the restaurant's published information highlights fresh daily-sourced vegetables, spices, and coconut. The website presents this as one of the restaurant's food-quality features.
+------------------------------------------------------------------------------
+
+CHUNK 37
+TOPIC: Authentic South Indian Taste
+ALSO ASKED AS: Is your food traditional?; Do you make authentic South Indian food?; Are your batters freshly ground?
+CONTENT: K.K. Restaurant describes its food as offering authentic South Indian taste. Its website highlights family recipes, stone-ground batters, and slow-cooked gravies as part of its cooking approach. Customers asking about the style of food can be told that the restaurant's published description emphasizes traditional South Indian preparations. The menu includes familiar dishes such as dosa, idli, pongal, South Indian Meals, and filter coffee.
+------------------------------------------------------------------------------
+
+CHUNK 38
+TOPIC: Experienced Chefs
+ALSO ASKED AS: Are your chefs experienced?; Who prepares the food?; Do you have traditional cooks?
+CONTENT: K.K. Restaurant's website describes its chefs as having decades of experience in traditional South Indian cooking. This is presented as one of the restaurant's strengths and is intended to communicate experience in preparing traditional dishes. Customers asking about the kitchen team can be told that the restaurant's published description highlights chefs with extensive traditional South Indian cooking experience. The menu includes dishes such as dosa, idli, pongal, meals, and Chettinad chicken.
+------------------------------------------------------------------------------
+
+CHUNK 39
+TOPIC: Family Dining Experience
+ALSO ASKED AS: Is this a good place for families?; Can I visit with friends or children?; Is the restaurant suitable for groups?
+CONTENT: K.K. Restaurant presents its dining space as a comfortable place for family meals, celebrations, and quiet evenings. The restaurant serves a broad customer audience that includes families, friends, couples, students, tourists, and groups looking for Indian food and a comfortable dining setting. Customers can visit for dine-in service, make a table reservation, or choose takeaway. Free parking and requested birthday or anniversary celebrations are also available as part of the restaurant's stated offerings.
+------------------------------------------------------------------------------
+
+END OF KNOWLEDGE BASE
+Total chunks: 39

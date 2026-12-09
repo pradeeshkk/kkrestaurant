@@ -4,6 +4,7 @@ import App from './App.jsx';
 import './styles/base.css';
 import './styles/layout.css';
 import './styles/sections.css';
+import './styles/chatbot.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
